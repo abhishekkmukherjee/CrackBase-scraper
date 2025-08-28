@@ -1,0 +1,28 @@
+[
+  {
+    "type": "greenhouse",
+    "company": "ExampleCorp GH",
+    "slug": "examplecorp",
+    "indiaOnly": true
+  },
+  {
+    "type": "lever",
+    "company": "ExampleCorp Lever",
+    "slug": "examplelever",
+    "indiaOnly": true
+  },
+  {
+    "type": "html",
+    "company": "ExampleCorp HTML",
+    "slug": "examplehtml",
+    "url": "https://careers.example.com/jobs",
+    "baseUrl": "https://careers.example.com",
+    "selectors": {
+      "list": ".job-card",
+      "title": ".job-title",
+      "location": ".job-location",
+      "link": "a.job-apply"
+    },
+    "indiaOnly": true
+  }
+]
